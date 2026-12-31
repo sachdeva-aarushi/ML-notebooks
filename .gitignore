@@ -10,3 +10,4 @@ nyc-taxi-analysis/data/reference/taxi_zone_lookup.csv
 credit-card-fraud-detection/*.csv
 handwritten-digit-recognition/Train.csv
 handwritten-digit-recognition/test.csv
+agriagent/dataset/
